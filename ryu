@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ryu | American Garage Apprentice</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0c0f16;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:0 10%;
+    background:linear-gradient(to right,#000 40%,#111827);
+}
+
+header h1{
+    font-size:70px;
+    letter-spacing:3px;
+}
+
+header h2{
+    color:#8b5cf6;
+    font-weight:300;
+    margin-top:10px;
+}
+
+header p{
+    max-width:600px;
+    margin-top:25px;
+    color:#bdbdbd;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:12px 30px;
+    border:1px solid #8b5cf6;
+    color:#8b5cf6;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#8b5cf6;
+    color:white;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.dark{
+    background:#111827;
+}
+
+.section-title{
+    font-size:35px;
+    margin-bottom:40px;
+    border-left:5px solid #8b5cf6;
+    padding-left:15px;
+}
+
+.card{
+    background:#1f2937;
+    padding:30px;
+    margin-bottom:30px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    background:#252f3f;
+}
+
+.card h3{
+    color:#8b5cf6;
+    margin-bottom:15px;
+}
+
+.quote{
+    font-size:28px;
+    text-align:center;
+    max-width:800px;
+    margin:0 auto;
+    color:#d4d4d4;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#0b0d12;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>RYU</h1>
+    <h2>American Garage Apprentice</h2>
+    <p>
+        I’m not a master mechanic. Not even close.  
+        I’m an apprentice — learning the craft the real way.  
+        Grease on my hands. Mistakes in the process. Discipline in the mindset.  
+        Every day is about getting better than yesterday.
+    </p>
+    <a href="#about" class="btn">Explore</a>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <h3>Still Learning</h3>
+        <p>
+            I’m in training. I don’t pretend to know everything.
+            I study engines, tools, systems, and the mindset behind real craftsmanship.
+            Growth matters more than ego.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>American Garage Mindset</h3>
+        <p>
+            Respect the grind. Respect the noise of machines.
+            Show up early. Leave late. Stay sharp.
+            That’s the culture I follow.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Built Over Time</h3>
+        <p>
+            Skill isn’t magic. It’s repetition.
+            It’s learning from the older guys.
+            It’s breaking something and fixing it better the second time.
+        </p>
+    </div>
+</section>
+
+<section class="dark">
+    <h2 class="section-title">Philosophy</h2>
+
+    <div class="quote">
+        “You don’t start great.  
+        You start consistent — and greatness shows up later.”
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Current Focus</h2>
+
+    <div class="card">
+        <h3>Mechanical Fundamentals</h3>
+        <p>
+            Understanding the basics before chasing speed.
+            Tight foundations build strong machines.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Discipline</h3>
+        <p>
+            Skill grows when discipline stays.
+            No shortcuts. No fake image.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Identity</h3>
+        <p>
+            I don’t need to be the best yet.
+            I just need to become better — daily.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Ryu — Built with Thai roots. Driven by American attitude.
+</footer>
+
+</body>
+</html>
